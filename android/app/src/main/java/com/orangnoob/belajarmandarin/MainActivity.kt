@@ -123,6 +123,12 @@ class MainActivity : ComponentActivity() {
                     (function() {
                       var modal = document.getElementById('mw');
                       var drawer = document.getElementById('dw');
+                      var mobileSheet = document.getElementById('mobileSheet');
+                      if (mobileSheet && mobileSheet.classList.contains('open')) {
+                        var closeSheet = document.querySelector('[data-a="mobileclose"]');
+                        if (closeSheet) closeSheet.click();
+                        return 'handled';
+                      }
                       if ((modal && modal.classList.contains('open')) ||
                           (drawer && drawer.classList.contains('open'))) {
                         document.dispatchEvent(new KeyboardEvent('keydown', {key:'Escape', bubbles:true}));
