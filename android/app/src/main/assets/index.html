@@ -638,6 +638,25 @@ main{padding:18px 14px 96px}
 .heat{gap:4px}
 .dictin{font-size:15px}
 }
+
+/* Mobile-first navigation and touch layout refresh */
+@media(max-width:720px){
+:root{--top:56px}body{font-size:14px}.topbar{height:var(--top);padding:0 12px;gap:8px}.top-right{gap:6px}.top-right .chip.streak{padding:6px 9px;font-size:11px}.top-right .snd{width:34px;height:34px;padding:0;justify-content:center;border-radius:50%}.top-right .snd span{display:none}.top-right .avatar{width:32px!important;height:32px!important}.crumb{font-size:11px}
+main{padding:15px 12px calc(112px + env(safe-area-inset-bottom))}.phead{align-items:flex-start;gap:10px;margin-bottom:16px}.phead>div{min-width:0;flex:1}.phead h1{font-size:23px;line-height:1.22}.phead p{font-size:12.5px;line-height:1.6}.eyebrow{font-size:10px;margin-bottom:5px}
+.hero{border-radius:17px}.hero-in{padding:22px 17px}.hero h2{font-size:29px;max-width:290px}.hero p{font-size:12px;line-height:1.65}.hero-cta{display:grid;grid-template-columns:1fr;gap:8px}.hero-cta .btn{width:100%;min-height:44px}.hero-foot{font-size:10px}
+.stats{gap:8px;margin:12px 0 4px}.stat{padding:12px;border-radius:12px}.stat-ic{width:30px;height:30px;margin-bottom:8px}.stat b{font-size:21px}.stat .lab{font-size:10.5px}.stat .det{font-size:9.5px;line-height:1.45}.sect{margin-top:22px}.sect-head{margin-bottom:11px}.sect-head h2{font-size:17px}.sect-head p{font-size:11.5px}.card{padding:14px;border-radius:13px}.btn{min-height:42px;padding:10px 13px}.btn.sm{min-height:38px}.nav-item{min-height:46px}.course{border-radius:13px}.course-art{height:92px}
+.tabbar{display:flex;align-items:flex-end;justify-content:space-around;position:fixed;left:0;right:0;bottom:0;z-index:75;min-height:68px;padding:6px 8px calc(7px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);backdrop-filter:blur(18px);border-top:1px solid rgba(210,216,198,.85);box-shadow:0 -8px 28px rgba(28,42,33,.08)}
+.tabbar .mobile-tab{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:5px 2px 3px;border-radius:11px;color:var(--dim);font-size:10px;font-weight:700;min-height:50px}.tabbar .mobile-tab .ic{width:20px;height:20px}.tabbar .mobile-tab.on{color:var(--clay);background:transparent}.tabbar .mobile-tab.on span{position:relative}.tabbar .mobile-tab.on span:before{content:"";position:absolute;width:18px;height:3px;border-radius:9px;background:var(--clay);top:-7px;left:50%;transform:translateX(-50%)}
+.tabbar .mobile-fab{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:var(--pine);font-size:9px;font-weight:700;min-height:58px}.mobile-fab>span{width:52px;height:52px;margin-top:-27px;border-radius:18px;display:grid;place-items:center;color:#FFF8EF;background:linear-gradient(145deg,var(--clay2),var(--clay) 68%,var(--clay-deep));box-shadow:0 7px 18px rgba(180,85,60,.34);border:4px solid var(--paper)}.mobile-fab[aria-expanded="true"]>span{transform:rotate(45deg)}.mobile-fab small{font-size:9px;font-weight:700}
+.mobile-sheet{position:fixed;inset:0;z-index:88;visibility:hidden;pointer-events:none}.mobile-sheet.open{visibility:visible;pointer-events:auto}.mobile-sheet-scrim{position:absolute;inset:0;background:rgba(18,30,22,.48);backdrop-filter:blur(3px);opacity:0;transition:opacity .25s}.mobile-sheet.open .mobile-sheet-scrim{opacity:1}
+.mobile-sheet-panel{position:absolute;left:0;right:0;bottom:0;max-height:min(78vh,680px);overflow-y:auto;padding:9px 18px calc(22px + env(safe-area-inset-bottom));border-radius:24px 24px 0 0;background:var(--overlay);box-shadow:0 -18px 55px rgba(24,36,28,.2);transform:translateY(105%);transition:transform .32s cubic-bezier(.2,.8,.2,1);overscroll-behavior:contain}.mobile-sheet.open .mobile-sheet-panel{transform:translateY(0)}.mobile-sheet-handle{width:38px;height:4px;border-radius:9px;background:var(--line2);margin:0 auto 16px}.mobile-sheet-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:17px}.mobile-sheet-head .eyebrow{letter-spacing:.15em}.mobile-sheet-head h2{font-size:22px}.mobile-sheet-head p{font-size:12px;color:var(--mut);margin-top:4px}
+.mobile-destinations{display:grid;grid-template-columns:1fr 1fr;gap:9px}.mobile-destinations>button{display:grid;grid-template-columns:38px 1fr;grid-template-rows:auto auto;align-items:center;text-align:left;column-gap:10px;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);min-width:0}.mobile-dest-icon{grid-row:1/3;width:38px;height:38px;border-radius:12px;display:grid;place-items:center}.mobile-dest-icon.clay{background:var(--clay-soft);color:var(--clay)}.mobile-dest-icon.sage{background:var(--sage-soft);color:var(--pine)}.mobile-dest-icon.amber{background:var(--amber-soft);color:var(--amber)}.mobile-dest-icon.blue{background:var(--azure-soft);color:var(--azure)}.mobile-destinations b{font-size:12px;line-height:1.3}.mobile-destinations small{font-size:9.5px;color:var(--dim);line-height:1.3}.mobile-sheet-divider{height:1px;background:var(--line);margin:17px 0 11px}.mobile-sheet-actions{display:grid;grid-template-columns:1fr 1fr;gap:7px}.mobile-sheet-actions button{display:flex;align-items:center;gap:9px;padding:11px 10px;border-radius:10px;background:var(--surface2);color:var(--ink2);font-size:11.5px;font-weight:700;text-align:left;min-height:44px}.mobile-sheet-actions .ic{color:var(--clay);flex:none}
+#drawer{top:auto;left:0;right:0;bottom:0;width:100%;max-height:84dvh;border:0;border-top:1px solid var(--line2);border-radius:22px 22px 0 0;padding:20px 17px calc(24px + env(safe-area-inset-bottom));transform:translateY(105%);box-shadow:0 -18px 55px rgba(24,36,28,.2)}.dw.open #drawer{transform:translateY(0)}
+#modal{top:auto;bottom:0;left:0;right:0;transform:translateY(105%);width:100%;max-width:none;max-height:88dvh;border-radius:22px 22px 0 0;padding:25px 18px calc(22px + env(safe-area-inset-bottom));border:0;border-top:3px solid var(--clay);opacity:1}.mw.open #modal{transform:translateY(0)}.mclose{top:13px;right:13px}
+#toTop{bottom:calc(84px + env(safe-area-inset-bottom));right:12px}#toasts{bottom:calc(82px + env(safe-area-inset-bottom));left:10px;right:10px}footer{font-size:10px;line-height:1.5;gap:7px}.tblwrap{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}input,select,textarea{max-width:100%;min-height:42px}.frow{min-width:0}.frow input,.frow select,.frow textarea{width:100%}.chips{gap:6px;flex-wrap:wrap}.chip{font-size:10.5px;padding:6px 9px}
+}
+@media(max-width:390px){main{padding-left:10px;padding-right:10px}.topbar{padding:0 9px}.phead h1{font-size:21px}.mobile-sheet-panel{padding-left:14px;padding-right:14px}.mobile-destinations{gap:7px}.mobile-destinations>button{padding:10px;column-gap:7px}.mobile-destinations b{font-size:11px}.mobile-destinations small{font-size:9px}}
+
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important}}
 </style>
 </head>
@@ -676,6 +695,26 @@ main{padding:18px 14px 96px}
 </main>
 </div>
 <nav class="tabbar" id="tabbar"></nav>
+<div class="mobile-sheet" id="mobileSheet" aria-hidden="true">
+  <button class="mobile-sheet-scrim" data-a="mobileclose" aria-label="Tutup menu"></button>
+  <section class="mobile-sheet-panel" role="dialog" aria-modal="true" aria-labelledby="mobileSheetTitle">
+    <div class="mobile-sheet-handle"></div>
+    <div class="mobile-sheet-head"><div><span class="eyebrow">RUANG BELAJAR</span><h2 id="mobileSheetTitle">Jelajahi lingua.</h2><p>Pilih fitur yang ingin kamu buka.</p></div><button class="iconbtn" data-a="mobileclose" aria-label="Tutup">${I("x",19)}</button></div>
+    <div class="mobile-destinations">
+      <button data-a="nav" data-v="exam"><span class="mobile-dest-icon clay">${I("test",20)}</span><b>Mock Test</b><small>HSK & TOCFL</small></button>
+      <button data-a="nav" data-v="lab"><span class="mobile-dest-icon sage">${I("wave",20)}</span><b>Pinyin & Nada</b><small>Pelafalan & goresan</small></button>
+      <button data-a="nav" data-v="stats"><span class="mobile-dest-icon amber">${I("chart",20)}</span><b>Statistik</b><small>Progres belajarmu</small></button>
+      <button data-a="nav" data-v="vocab"><span class="mobile-dest-icon blue">${I("cards",20)}</span><b>Kosakata</b><small>Kartu & koleksi kata</small></button>
+    </div>
+    <div class="mobile-sheet-divider"></div>
+    <div class="mobile-sheet-actions">
+      <button data-a="reviewstart">${I("refresh",17)}<span>Ulasan harian</span></button>
+      <button data-a="quick" data-q="fc">${I("cards",17)}<span>Flashcard</span></button>
+      <button data-a="help">${I("head",17)}<span>Panduan</span></button>
+      <button data-a="changelog">${I("book",17)}<span>Pembaruan</span></button>
+    </div>
+  </section>
+</div>
 <button id="toTop" class="iconbtn" data-a="totop" aria-label="Kembali ke atas"><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></button>
 <div class="dw" id="dw"><div class="scrim" data-a="dclose"></div><aside id="drawer" role="dialog" aria-label="Detail kata"></aside></div>
 <div class="mw" id="mw"><div class="scrim" data-a="mclose"></div><div id="modal" role="dialog" aria-modal="true"></div></div>
@@ -1209,7 +1248,7 @@ ${FOCUS.on||FOCUS.left>0?`<span class="chip focus" id="focusChip" data-a="nav" d
 function sideMeter(){const d=day(),p=clamp(Math.round(100*d.sec/(S.goalMin*60)),0,100);
 $("#sideMeter").innerHTML=`<b><span>Target harian</span><span>${Math.floor(d.sec/60)}/${S.goalMin} mnt</span></b><div class="track"><i data-w="${p}%" style="width:0"></i></div>`;post()}
 function nav(){$("#nav").innerHTML=NAV.map(n=>`<button class="nav-item ${PAGE===n.v?"on":""}" data-a="nav" data-v="${n.v}">${I(n.ic,19)}<span>${n.l}</span><span class="han">${n.hz}</span></button>`).join("");
-$("#tabbar").innerHTML=NAV.slice(0,5).map(n=>`<button class="${PAGE===n.v?"on":""}" data-a="nav" data-v="${n.v}">${I(n.ic,19)}<span>${n.l==="Jalur Belajar"?"Belajar":n.l==="Mock Test"?"Ujian":n.l}</span></button>`).join("");
+$("#tabbar").innerHTML=[...NAV.filter(n=>["home","learn","practice","vocab"].includes(n.v)).map(n=>`<button class="mobile-tab ${PAGE===n.v?"on":""}" data-a="nav" data-v="${n.v}" aria-label="${n.l}">${I(n.ic,19)}<span>${n.v==="home"?"Beranda":n.v==="learn"?"Belajar":n.v==="practice"?"Latihan":"Kata"}</span></button>`),`<button class="mobile-fab" data-a="mobilemore" aria-label="Buka semua fitur" aria-expanded="false"><span>${I("plus",24)}</span><small>Lainnya</small></button>`].join("");
 $("#profile").innerHTML=`<div class="avatar">${esc((S.name||"?").charAt(0).toUpperCase())}</div><div class="grow"><b>${esc(S.name||"Pelajar")}</b><span>${totalXp().toLocaleString("id-ID")} XP · ${S.mastered.length} kata</span></div><button class="iconbtn sm" data-a="name" aria-label="Ubah nama">${I("pen",14)}</button>`;
 $("#crumb").textContent=(NAV.find(n=>n.v===PAGE)||{}).l||"Beranda"}
 function go(v){if(Q.on||T.on){modal(`<h3>Sesi sedang berjalan</h3><p class="small muted">Keluar sekarang akan membatalkan sesi ini tanpa menyimpan hasilnya.</p>`,()=>{abort();go(v)},"Ya, keluar",true);return}
@@ -1763,10 +1802,12 @@ ${S.tests.length?S.tests.map(t=>`<tr><td><span class="tag ${t.type==="HSK"?"t-cl
 <div class="sect rv"><div class="sect-head"><div><h2>Prestasi <span class="dot"></span></h2><p>${achs.filter(a=>a.done).length} dari ${achs.length} terbuka.</p></div></div>
 <div class="achgrid stag">${achs.map((a,i)=>`<div class="ach ${a.done?"done":""}" style="--i:${i}"><div class="ai">${I(a.ic,19)}</div><div class="grow"><b>${a.n} ${a.done?I("check",13):""}</b><p>${a.d}</p>${a.done?"":`<div class="track" style="margin-top:7px"><i data-w="${Math.round(a.p*100)}%" style="width:0"></i></div>`}</div></div>`).join("")}</div></div>`}
 const A={
-nav:e=>go(e.dataset.v),
+nav:e=>{A.mobileclose();A.closemenu();go(e.dataset.v)},
 totop:()=>window.scrollTo({top:0,behavior:FX.red?"auto":"smooth"}),
 menu:()=>{$("#sidebar").classList.add("open");$("#backdrop").classList.add("open");document.body.classList.add("lock")},
 closemenu:()=>{$("#sidebar").classList.remove("open");$("#backdrop").classList.remove("open");if(!$("#mw").classList.contains("open")&&!$("#dw").classList.contains("open"))document.body.classList.remove("lock")},
+mobilemore:()=>{const sheet=$("#mobileSheet");sheet.classList.add("open");sheet.setAttribute("aria-hidden","false");const fab=$(".mobile-fab");if(fab)fab.setAttribute("aria-expanded","true");document.body.classList.add("lock")},
+mobileclose:()=>{const sheet=$("#mobileSheet");if(sheet){sheet.classList.remove("open");sheet.setAttribute("aria-hidden","true")}const fab=$(".mobile-fab");if(fab)fab.setAttribute("aria-expanded","false");if(!$("#mw").classList.contains("open")&&!$("#dw").classList.contains("open")&&!$("#sidebar").classList.contains("open"))document.body.classList.remove("lock")},
 sound:()=>{S.sound=!S.sound;save();if(MG)MG.gain.value=S.sound?1:0;if(!S.sound)stopSpeak();else sfx.ok();hud();toast(S.sound?"Seluruh suara dinyalakan.":"Seluruh suara dimatikan (audio dan efek).","info")},
 speak:e=>{const s=SK[e.dataset.k];if(s)speak(s.t,s.tr,e)},
 speakw:e=>{const w=findW(e.dataset.id);if(w)speak(w.hz,false,e)},
@@ -1912,7 +1953,7 @@ document.addEventListener("keydown",e=>{
 if(e.target.id==="dictIn"){if(e.key==="Enter"){e.preventDefault();Q.lock?qNext():qDictSubmit()}else if(e.key==="Escape")A.qquit();return}
 const typing=/INPUT|SELECT|TEXTAREA/.test(e.target.tagName);
 if($("#mw").classList.contains("open")){if(e.key==="Escape")mclose();else if(e.key==="Enter"){e.preventDefault();A.mok()}return}
-if($("#dw").classList.contains("open")){if(e.key==="Escape")dclose();return}
+if($("#mobileSheet").classList.contains("open")){if(e.key==="Escape")A.mobileclose();return}if($("#dw").classList.contains("open")){if(e.key==="Escape")dclose();return}
 if(typing)return;
 if(!AC&&(e.key==="Enter"||/^[1-9]$/.test(e.key)))ac();
 if(Q.on){const q=Q.qs[Q.i];
