@@ -1931,7 +1931,7 @@ strokechar:e=>{PAD.ch=e.dataset.h.slice(0,1);LAB.tab="stroke";dclose();go("lab")
 document.addEventListener("click",e=>{
 if(e.target.closest("input,select,textarea,label"))return;
 const el=e.target.closest("[data-a]");if(!el)return;if(!AC)ac();
-const f=A[el.dataset.a];if(f)f(el,e)});
+const f=A[el.dataset.a];if(f){if(el.closest("#mobileSheet")&&el.dataset.a!=="mobileclose")A.mobileclose();f(el,e)}});
 document.addEventListener("input",e=>{const el=e.target,k=el.dataset.i;if(!k)return;
 if(k==="vq"){VF.q=el.value;vrefresh()}
 else if(k==="rate"){S.rate=parseFloat(el.value);save();const l=$("#rateLbl");if(l)l.textContent=S.rate.toFixed(2)+"×"}
