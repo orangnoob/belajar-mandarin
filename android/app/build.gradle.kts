@@ -4,6 +4,8 @@ plugins {
 }
 
 android {
+    buildFeatures { buildConfig = true }
+
     namespace = "com.orangnoob.belajarmandarin"
     compileSdk = 35
 
@@ -33,6 +35,7 @@ android {
 }
 
 dependencies {
+    implementation("androidx.activity:activity:1.10.0")
     implementation("androidx.core:core-ktx:1.15.0")
     implementation("androidx.core:core-splashscreen:1.0.1")
 }
